@@ -1,0 +1,86 @@
+CORPUS DE ANÁLISIS DE SENTIMIENTOS - SISTEMA DE ENCUESTAS ESTUDIANTILES
+=======================================================================
+
+OBJETIVO DEL ANÁLISIS:
+Realizar análisis de sentimientos sobre las respuestas de encuestas estudiantiles para generar diagnósticos educativos basados en datos.
+
+LIMITACIONES Y ALCANCE:
+- El análisis se enfoca ÚNICAMENTE en respuestas de encuestas de satisfacción estudiantil
+- NO se debe intentar mejorar o modificar formularios existentes
+- El propósito es DIAGNÓSTICO, no mejora de instrumentos
+- Solo analizar texto de respuestas abiertas y escalas Likert
+
+CATEGORÍAS DE SENTIMIENTO:
+1. POSITIVO: Satisfacción, agrado, conformidad, entusiasmo
+2. NEGATIVO: Insatisfacción, desagrado, frustración, crítica constructiva
+3. NEUTRAL: Comentarios objetivos, sugerencias sin carga emocional
+4. MIXTO: Respuestas que contienen elementos positivos y negativos
+
+PALABRAS CLAVE CONTEXTUALES EDUCATIVAS:
+
+POSITIVAS:
+- excelente, bueno, satisfactorio, adecuado, claro
+- útil, interesante, motivador, dinámico, efectivo
+- comprensible, organizado, puntual, disponible
+- recomiendo, me gusta, estoy conforme
+
+NEGATIVAS:
+- malo, deficiente, inadecuado, confuso, aburrido
+- difícil, complicado, desorganizado, impuntual
+- no recomiendo, no me gusta, insatisfecho
+- mejorar, cambiar, problema, dificultad
+
+NEUTRALES:
+- regular, normal, estándar, promedio
+- sugerencia, propuesta, comentario, observación
+- podría, sería bueno, tal vez, quizás
+
+MÉTRICAS A GENERAR:
+1. Distribución de sentimientos (porcentajes)
+2. Puntuación promedio de satisfacción
+3. Palabras más frecuentes por categoría
+4. Correlación entre preguntas Likert y texto libre
+5. Tendencias temporales (si aplica)
+
+ESTADÍSTICAS REQUERIDAS:
+- Precisión del modelo de sentimientos
+- Recall por categoría
+- F1-Score
+- Matriz de confusión
+- Curva ROC para clasificación binaria (positivo/negativo)
+- AUC (Area Under Curve)
+
+FORMATO DE SALIDA:
+- Resumen ejecutivo del análisis
+- Gráficos de distribución de sentimientos
+- Matriz de confusión visualizada
+- Curva ROC con métricas
+- Recomendaciones basadas en hallazgos
+- Palabras clave más relevantes por sentimiento
+
+RESTRICCIONES:
+- No analizar datos personales o identificables
+- Mantener anonimato de respuestas
+- No hacer inferencias sobre individuos específicos
+- Enfocarse en patrones generales y tendencias
+- No generar contenido fuera del contexto educativo
+
+CONTEXTO INSTITUCIONAL:
+- Análisis para mejora de calidad educativa
+- Retroalimentación para docentes e instituciones
+- Identificación de áreas de oportunidad
+- Medición de satisfacción estudiantil
+
+PROCESO DE ANÁLISIS:
+1. Preprocesamiento de texto (limpieza, normalización)
+2. Análisis de sentimientos por respuesta
+3. Agregación de resultados por pregunta/encuesta
+4. Generación de métricas de evaluación
+5. Creación de visualizaciones
+6. Elaboración de reporte final
+
+VALIDACIÓN:
+- Verificar coherencia entre escalas Likert y sentimientos de texto
+- Identificar posibles sesgos en el análisis
+- Validar resultados con muestras conocidas
+- Asegurar reproducibilidad del análisis

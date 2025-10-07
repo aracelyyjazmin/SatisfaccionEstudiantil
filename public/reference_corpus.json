@@ -1,0 +1,145 @@
+{
+  "reference_responses": [
+    {
+      "text": "Me encanta esta materia, el profesor explica muy bien y los temas son interesantes",
+      "sentiment": "positivo",
+      "confidence": 0.95,
+      "category": "satisfaccion_docente"
+    },
+    {
+      "text": "Las clases son aburridas y no entiendo nada, necesito más apoyo",
+      "sentiment": "negativo",
+      "confidence": 0.88,
+      "category": "dificultad_comprension"
+    },
+    {
+      "text": "La materia está bien, ni muy fácil ni muy difícil",
+      "sentiment": "neutral",
+      "confidence": 0.75,
+      "category": "evaluacion_general"
+    },
+    {
+      "text": "Me gusta el contenido pero las evaluaciones son muy difíciles",
+      "sentiment": "mixto",
+      "confidence": 0.82,
+      "category": "contenido_vs_evaluacion"
+    },
+    {
+      "text": "Excelente curso, aprendí mucho y me siento preparado para el futuro",
+      "sentiment": "positivo",
+      "confidence": 0.92,
+      "category": "aprendizaje_efectivo"
+    },
+    {
+      "text": "No me gusta nada, es muy complicado y el profesor no ayuda",
+      "sentiment": "negativo",
+      "confidence": 0.90,
+      "category": "insatisfaccion_general"
+    },
+    {
+      "text": "Está bien, cumple con lo esperado",
+      "sentiment": "neutral",
+      "confidence": 0.70,
+      "category": "expectativas_cumplidas"
+    },
+    {
+      "text": "Me gusta la teoría pero las prácticas son confusas",
+      "sentiment": "mixto",
+      "confidence": 0.78,
+      "category": "teoria_vs_practica"
+    },
+    {
+      "text": "Fantástico, recomiendo esta materia a todos mis compañeros",
+      "sentiment": "positivo",
+      "confidence": 0.96,
+      "category": "recomendacion_positiva"
+    },
+    {
+      "text": "Muy frustrante, no logro seguir el ritmo de la clase",
+      "sentiment": "negativo",
+      "confidence": 0.85,
+      "category": "ritmo_inadecuado"
+    },
+    {
+      "text": "Regular, hay cosas buenas y malas",
+      "sentiment": "neutral",
+      "confidence": 0.65,
+      "category": "evaluacion_balanceada"
+    },
+    {
+      "text": "El profesor es bueno pero el material es muy denso",
+      "sentiment": "mixto",
+      "confidence": 0.80,
+      "category": "docente_vs_material"
+    },
+    {
+      "text": "Increíble experiencia de aprendizaje, muy motivador",
+      "sentiment": "positivo",
+      "confidence": 0.94,
+      "category": "motivacion_alta"
+    },
+    {
+      "text": "Odio esta materia, es una pérdida de tiempo",
+      "sentiment": "negativo",
+      "confidence": 0.93,
+      "category": "rechazo_total"
+    },
+    {
+      "text": "No tengo una opinión fuerte, es aceptable",
+      "sentiment": "neutral",
+      "confidence": 0.68,
+      "category": "indiferencia"
+    },
+    {
+      "text": "Me gusta el enfoque pero necesita más ejemplos prácticos",
+      "sentiment": "mixto",
+      "confidence": 0.77,
+      "category": "enfoque_vs_aplicacion"
+    },
+    {
+      "text": "Perfecto balance entre teoría y práctica, muy satisfecho",
+      "sentiment": "positivo",
+      "confidence": 0.91,
+      "category": "balance_ideal"
+    },
+    {
+      "text": "Demasiado difícil, me siento perdido constantemente",
+      "sentiment": "negativo",
+      "confidence": 0.87,
+      "category": "dificultad_excesiva"
+    },
+    {
+      "text": "Cumple con los objetivos básicos del curso",
+      "sentiment": "neutral",
+      "confidence": 0.72,
+      "category": "objetivos_basicos"
+    },
+    {
+      "text": "Interesante contenido pero evaluaciones injustas",
+      "sentiment": "mixto",
+      "confidence": 0.79,
+      "category": "contenido_vs_evaluacion"
+    }
+  ],
+  "satisfaction_categories": {
+    "satisfaccion_docente": "Satisfacción con el desempeño del docente",
+    "dificultad_comprension": "Dificultades en la comprensión del contenido",
+    "evaluacion_general": "Evaluación general del curso",
+    "contenido_vs_evaluacion": "Discrepancia entre contenido y evaluaciones",
+    "aprendizaje_efectivo": "Percepción de aprendizaje efectivo",
+    "insatisfaccion_general": "Insatisfacción general con el curso",
+    "expectativas_cumplidas": "Cumplimiento de expectativas",
+    "teoria_vs_practica": "Balance entre teoría y práctica",
+    "recomendacion_positiva": "Disposición a recomendar el curso",
+    "ritmo_inadecuado": "Problemas con el ritmo de enseñanza",
+    "evaluacion_balanceada": "Evaluación equilibrada del curso",
+    "docente_vs_material": "Discrepancia entre docente y material",
+    "motivacion_alta": "Alto nivel de motivación generado",
+    "rechazo_total": "Rechazo completo del curso",
+    "indiferencia": "Actitud neutral o indiferente",
+    "enfoque_vs_aplicacion": "Discrepancia entre enfoque y aplicación",
+    "balance_ideal": "Percepción de balance ideal",
+    "dificultad_excesiva": "Percepción de dificultad excesiva",
+    "objetivos_basicos": "Cumplimiento de objetivos mínimos"
+  }
+}
